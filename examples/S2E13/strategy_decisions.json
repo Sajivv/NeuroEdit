@@ -1,0 +1,226 @@
+{
+  "episode_id": "S2E13",
+  "status": "first_draft_decisions_for_review",
+  "source_index": "../Course_Sources_Weeks_5_and_8.md",
+  "decisions": [
+    {
+      "decision_id": "D01",
+      "course_categories": [
+        "personal",
+        "primacy_recency"
+      ],
+      "creative_choice": "Name the marina and visit benefit in the approved opening, with a brief catch preview.",
+      "beat_ids": [
+        "B01"
+      ],
+      "course_source_locators": [
+        "W8: Key Takeaways: Week 8",
+        "W8: Discussion Post: Week 8"
+      ],
+      "evidence_assets": [
+        "S2E13-A002",
+        "S2E13-A005",
+        "S2E13-A008"
+      ],
+      "creator_context_file": "strategy_brief.md",
+      "expected_response_hypothesis": "A clear promise may help relevant viewers decide to continue.",
+      "evaluation": "Ask what viewers expect after the opening; compare expectation with delivered content.",
+      "uncertainty": "The benefit and opening are creator approved; attention effect is untested.",
+      "measured_effect": null,
+      "empirical_scope_note": "Course application hypothesis; do not infer brain activation or behavioral gain from design alone."
+    },
+    {
+      "decision_id": "D02",
+      "course_categories": [
+        "contrastable",
+        "emotional"
+      ],
+      "creative_choice": "Use actual wooded arrival and changed group plans as setup.",
+      "beat_ids": [
+        "B02"
+      ],
+      "course_source_locators": [
+        "W5: The 6 Primal Stimuli",
+        "W5: Persuasion Catalysts"
+      ],
+      "evidence_assets": [
+        "S2E13-A005",
+        "S2E13-A007",
+        "S2E13-A009"
+      ],
+      "creator_context_file": "strategy_brief.md",
+      "expected_response_hypothesis": "The change in setting may establish discovery and make the visit relatable.",
+      "evaluation": "Ask which setting viewers recall and whether setup feels relevant.",
+      "uncertainty": "Do not invent busy traffic, isolation or a measured relaxation effect.",
+      "measured_effect": null,
+      "empirical_scope_note": "Course application hypothesis; do not infer brain activation or behavioral gain from design alone."
+    },
+    {
+      "decision_id": "D03",
+      "course_categories": [
+        "tangible",
+        "visual"
+      ],
+      "creative_choice": "Describe specific facilities and show the lounge.",
+      "beat_ids": [
+        "B03"
+      ],
+      "course_source_locators": [
+        "W5: Tangible Evidence: The Proof Factor",
+        "W8: The Neuroscience of Proving Claims"
+      ],
+      "evidence_assets": [
+        "S2E13-A005",
+        "S2E13-A020"
+      ],
+      "creator_context_file": "strategy_brief.md",
+      "expected_response_hypothesis": "Concrete visit details may make the informational benefit understandable.",
+      "evaluation": "Ask viewers to recall facilities and distinguish shown from narrated facts.",
+      "uncertainty": "Laundry/showers are creator-confirmed; no shower shot established.",
+      "measured_effect": null,
+      "empirical_scope_note": "Course application hypothesis; do not infer brain activation or behavioral gain from design alone."
+    },
+    {
+      "decision_id": "D04",
+      "course_categories": [
+        "contrastable",
+        "tangible",
+        "visual"
+      ],
+      "creative_choice": "Compare familiar pontoon experience with actual fishing features.",
+      "beat_ids": [
+        "B04",
+        "B05"
+      ],
+      "course_source_locators": [
+        "W5: The 6 Primal Stimuli",
+        "W8: The Neuroscience of Making Messages Tangible"
+      ],
+      "evidence_assets": [
+        "S2E13-A001",
+        "S2E13-A008",
+        "S2E13-A011",
+        "S2E13-A017"
+      ],
+      "creator_context_file": "strategy_brief.md",
+      "expected_response_hypothesis": "Named features with matching footage may clarify what makes the setup useful.",
+      "evaluation": "Ask which fishing features viewers can describe after viewing.",
+      "uncertainty": "Original swivel-seat speech and feature-specific shots need editing review.",
+      "measured_effect": null,
+      "empirical_scope_note": "Course application hypothesis; do not infer brain activation or behavioral gain from design alone."
+    },
+    {
+      "decision_id": "D05",
+      "course_categories": [
+        "emotional",
+        "tangible"
+      ],
+      "creative_choice": "Pay off the catch preview and connect the live well to actual use.",
+      "beat_ids": [
+        "B06",
+        "B07"
+      ],
+      "course_source_locators": [
+        "W5: Emotions: The Glue of Messaging",
+        "W8: Key Takeaways: Week 8"
+      ],
+      "evidence_assets": [
+        "S2E13-A002",
+        "S2E13-A013",
+        "S2E13-A017",
+        "S2E13-A019"
+      ],
+      "creator_context_file": "strategy_brief.md",
+      "expected_response_hypothesis": "Authentic excitement may sustain interest while the live well makes usefulness concrete.",
+      "evaluation": "Compare catch recall with feature recall; verify opening promise delivery.",
+      "uncertainty": "No exact cast number, fish measurement, bass-lure classification or catch-rate promise.",
+      "measured_effect": null,
+      "empirical_scope_note": "Course application hypothesis; do not infer brain activation or behavioral gain from design alone."
+    },
+    {
+      "decision_id": "D06",
+      "course_categories": [
+        "visual",
+        "personal"
+      ],
+      "creative_choice": "Keep exploration short and accurate to the morning outing.",
+      "beat_ids": [
+        "B08"
+      ],
+      "course_source_locators": [
+        "W5: Visual: The Most Dominant Channel",
+        "W8: The Importance of Research Questions"
+      ],
+      "evidence_assets": [
+        "S2E13-A009",
+        "S2E13-A014"
+      ],
+      "creator_context_file": "strategy_brief.md",
+      "expected_response_hypothesis": "Place-specific scenery may help viewers understand the outing they could consider.",
+      "evaluation": "Ask viewers what the episode actually establishes about the location and trip extent.",
+      "uncertainty": "Sparse GPS is not a route track; dog detail comes from creator clarification.",
+      "measured_effect": null,
+      "empirical_scope_note": "Course application hypothesis; do not infer brain activation or behavioral gain from design alone."
+    },
+    {
+      "decision_id": "D07",
+      "course_categories": [
+        "emotional",
+        "memorable"
+      ],
+      "creative_choice": "Include the requested family prank as a brief home epilogue; mention gutting without showing it.",
+      "beat_ids": [
+        "B09"
+      ],
+      "course_source_locators": [
+        "W5: Persuasion Catalysts",
+        "W5: Emotions: The Glue of Messaging"
+      ],
+      "evidence_assets": [
+        "S2E13-A022",
+        "S2E13-A023"
+      ],
+      "creator_context_file": "strategy_brief.md",
+      "expected_response_hypothesis": "A genuine humorous reaction may give the catch a memorable human payoff.",
+      "evaluation": "Ask if the epilogue supports or distracts from the marina story.",
+      "uncertainty": "Meaning and inclusion are creator confirmed; exact reaction speech remains unverified.",
+      "measured_effect": null,
+      "empirical_scope_note": "Course application hypothesis; do not infer brain activation or behavioral gain from design alone."
+    },
+    {
+      "decision_id": "D08",
+      "course_categories": [
+        "primacy_recency",
+        "personal"
+      ],
+      "creative_choice": "Return to nature as the closing reason to revisit, with a proposed simple follow invitation.",
+      "beat_ids": [
+        "B10"
+      ],
+      "course_source_locators": [
+        "W8: The Neuroscience of Primacy and Recency",
+        "W8: Key Takeaways: Week 8"
+      ],
+      "evidence_assets": [
+        "S2E13-A009",
+        "S2E13-A014"
+      ],
+      "creator_context_file": "strategy_brief.md",
+      "expected_response_hypothesis": "Revisiting the main benefit may support message recall and a reason to return to the channel.",
+      "evaluation": "Ask what would bring the creator back and measure intended/actual return behavior separately.",
+      "uncertainty": "Nature motivation confirmed; wording and follow invitation remain proposals. No memory or subscription effect established.",
+      "measured_effect": null,
+      "empirical_scope_note": "Course application hypothesis; do not infer brain activation or behavioral gain from design alone."
+    }
+  ],
+  "creator_script_review": {
+    "status": "draft_1_wording_approved",
+    "feedback": "Sounds exactly like me",
+    "remaining_reviews": [
+      "Exact original-audio excerpts and cut boundaries",
+      "Final captions and recorded narration timing",
+      "Final assembled video"
+    ],
+    "audience_effect_validated": false
+  }
+}

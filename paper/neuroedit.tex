@@ -1,0 +1,254 @@
+\documentclass[journal]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\newcommand{\project}{NeuroEdit}
+\begin{document}
+
+\title{NeuroEdit: A Human-Supervised Agentic Workflow for Neuromarketing-Informed Boating Videos}
+\author{Jay Gnanasekaran\\
+Johns Hopkins University, Whiting School of Engineering\\
+\textit{jgnanas1@jh.edu}}
+\markboth{NeuroAI Capstone Research Paper --- Working Draft, December 10, 2026}{}
+\maketitle
+
+\begin{abstract}
+For my boating content business, 3NOAB, sorting footage and assembling short videos has become a barrier to publishing consistently. This project investigates how focused AI agents can support production while applying course concepts about attention, persuasion, and memory. The implemented supervised workflow contains four agents: Footage Intelligence, Neuromarketing Strategist, Editor, and Persuasion Evaluator, followed by user approval. This paper documents how these agents were implemented, analyzing footage, producing a script and storyboard, editing CapCut timelines, evaluating the video, and revising the timeline for final review. 
+
+The workflow was applied to a 3NOAB episode containing 16 videos and 13 photographs. Footage Intelligence produced a timestamped inventory, speech transcripts and available location evidence, while my corrections clarified events and episode context. The Strategist developed the story using course principles, and the Editor assembled the footage around my recorded narration. The Evaluator returned a timestamped report that guided further visual alignment and a closing location label. The resulting 86.38-second CapCut project contained ten editable narration clips and 54 caption blocks. I reviewed and accepted the project, retaining thumbnail creation, final corrections, export and posting as manual steps. This case demonstrates the feasibility of the supervised workflow; comparative editing-time savings and effects on viewer understanding or persuasion remain to be tested.
+\end{abstract}
+
+\begin{IEEEkeywords}
+neuromarketing, human--AI collaboration, video production, multimedia analysis, agentic workflows
+\end{IEEEkeywords}
+
+\section{Introduction}
+\IEEEPARstart{A}{s} an independent user producing boating content, collecting footage is often easier than turning it into a finished story. For the last year, I have been trying to post videos of boating trips as marketing material for my business, 3NOAB, but I often find myself recording more footage without having time to sit down and edit it. The videos explain places I explore, show what a boating experience is like, and document moments with friends and family. My established format uses voiceover, captions, and season-and-episode labels, generally keeping each part within three minutes.
+
+The practical problem is the time required to reconstruct the day, select clips, write a script, and coordinate narration with the timeline. I have a backlog of unpublished footage and post less often because editing takes so long. I wanted to explore whether AI could shorten this process while allowing me to keep my own voice and make the final creative decisions.
+
+My Neuromarketing course gave this idea a second purpose. Rather than only producing more videos, I wanted to make videos that give viewers a reason to keep watching, remain subscribed, and return for future episodes. The course concepts encouraged me to move beyond choosing footage simply because it looked cool and instead consider the viewer's benefit, the evidence supporting the opening promise, and the role of emotion in the story~\cite{morinweek5,morinweek8}. The academic challenge is to translate those concepts into explicit creative decisions that I can explain and review, rather than simply asking AI to make a video engaging.
+
+\project{} combines these aims through four focused agents: Footage Intelligence, Neuromarketing Strategist, Editor, and Persuasion Evaluator. Together, they organize the source material, develop a course-grounded story, assemble an editable CapCut timeline, and recommend revisions, with my input and approval throughout. This paper documents their construction and application to one 3NOAB episode, including the manual steps I retained. The case demonstrates the workflow's feasibility; whether it reduces production time or improves audience response requires a separate comparison.
+
+\section{Research Statement}
+This project asks: \emph{Can a human-supervised AI workflow reduce the effort of producing educational boating videos while applying neuromarketing principles without sacrificing factual fidelity?} A second question is: \emph{Does an explicit neuromarketing strategy improves viewer understanding and engagement compared with an otherwise comparable edit without that strategy?} These questions separate production efficiency from audience response. Success at organizing footage does not, by itself, demonstrate a persuasive effect.
+
+\section{Background and Strategic Rationale}
+\subsection{Attention and Emotional Memory}
+For 3NOAB, an interesting moment is only useful if it helps communicate the story. A fish reveal or family reaction might draw attention, but I also want viewers to understand the location, learn something about the boating experience, and remember why they would return to the channel. This raises two questions for the editing process: how can narration, pictures, and captions work together without overwhelming the message, and how can emotional moments reinforce the useful information rather than distract from it? Research on attention and emotional memory provides a starting point for these design decisions.
+
+Lang's limited-capacity model treats mediated-message processing as constrained by available cognitive resources~\cite{lang2000}. For 3NOAB, this motivates testing clear sequencing, concise narration, and captions that support the scene rather than compete with it. These are design hypotheses, not guarantees that faster cuts or more stimulation will improve comprehension.
+
+Dolcos, LaBar, and Cabeza used functional MRI during emotional-picture encoding and found relationships between successful emotional memory and activity in amygdala and medial temporal memory structures~\cite{dolcos2004}. This provides a rationale for investigating memorable, authentic moments such as excitement over a catch or a family's reaction. Their experiment does not establish that a particular 3NOAB edit activates those systems or improves recall. This project collects behavioral feedback, not neural measurements.
+
+\subsection{Neuromarketing Strategy for 3NOAB}
+NeuroMap provides a practical persuasion framework associated with Morin and Renvoise~\cite{morin2018}. Its six stimuli are personal, contrastable, tangible, memorable, visual, and emotional~\cite{salesbrain}. I use these as planning categories rather than anatomical measurements. The audience need is specific: viewers considering an unfamiliar boating area may want to know what the marina offers, what kind of boat is available, and what the experience looks like. Relaxation, exploration, and shared humor are possible emotional benefits, but the video must still convey useful information about the area.
+
+For the first case, a truthful catch reveal could earn attention before the video explains the marina and fishing pontoon. Visible seating, fishing equipment, and user-confirmed amenities make the promised benefit concrete. A family prank can supply an emotional beat without changing what happened. These choices were implemented and reviewed by the user; no audience-effect comparison has been conducted. The Strategist's instructions are built off my Neuromarketing AI Week 5 and Week 8 coursework, keeping framework definitions separate from empirical claims~\cite{morinweek5,morinweek8}.
+
+\section{Manual Production Baseline}
+Before implementing the AI workflow, I repeated my manual process for Season 2, Episode 12 to refresh my understanding of the work. I do this all on my iPhone manually. I gathered the day's media into a Google Photos album and requested additional footage from people who joined the trip. I wrote a script, downloaded the media to my iPhone, and arranged clips in CapCut using a 9:16 timeline. Limited phone storage created an additional practical obstacle.
+
+I reframed and trimmed clips, chose original audio, muted unwanted material, and recorded voiceover in short segments as I revised the script. After synchronization, I generated and corrected captions, added text, and created a season-and-episode thumbnail in bold Bebas Neue. I reviewed and exported the video, adapted the script into platform captions, and selected available music while posting. This provided a qualitative baseline; I did not record comparable stage-level times. Posting was not included in the AI-assisted implementation.
+
+\section{System Architecture and Workflow}
+The user interacts with all four agents through a normal Codex chat. Each agent's role is defined by a saved skill that Codex follows when performing that stage of the workflow. The four roles divide evidence preparation, strategy, execution, and critique (Table~\ref{tab:roles}). They are logical responsibilities, not four independently trained models. Currently, an assistant follows a local skill and invokes deterministic media tools. There is no continuously running four-agent application.
+
+\begin{table}[t]
+\caption{NeuroEdit Roles and Current Implementation Status}
+\label{tab:roles}
+\centering\small
+\begin{tabularx}{\columnwidth}{@{}p{0.26\columnwidth}X@{}}
+\toprule
+Role & Responsibility and status \\
+\midrule
+Footage Intelligence & Prepare an inventory, speech evidence, location context, and review questions. Implemented as a supervised skill. \\
+Neuromarketing Strategist & Use course sources and the inventory to write a script and storyboard. First episode script user-approved; storyboard timing provisional. \\
+Editor & Build and revise an editable desktop CapCut timeline. User-reviewed through narration, evaluator-directed revisions and editable captions. \\
+Persuasion Evaluator & Review promise delivery, evidence, brand fit and course rationale. First report user-approved; visual recommendations applied by the Editor after approval. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The user prepares an album and starts an episode by supplying its season and episode number. The workflow creates or reuses an episode folder, receives the album ZIP, and preserves the archive. Footage Intelligence prepares the evidence; the Strategist develops the viewer benefit and story through short exchanges with the user; the Editor assembles pictures, receives my recording and aligns it; the Evaluator returns a report; and the Editor applies accepted revisions before captioning and user handoff. Connected Google Docs provide two complementary sources: episode background in \emph{3NOAB Captions}, and scripts in \emph{3NOAB Scripts}, matched using labels such as S2:E13. Reading the relevant sections and writing the first strategy-generated S2:E13 script into the Scripts document have been demonstrated.
+
+The review handoff routes story and hook problems to the Strategist and assembly problems to the Editor. The first Evaluator report implements this routing as proposed revision requests, not automatic changes. After I approved the recommendations, the Editor applied the visual changes and added captions. Its framework-based critique retains user approval and is not an independent measure of audience persuasion.
+
+\section{Footage Intelligence Implementation}
+\subsection{Local Skill and Reusable Tools}
+An agent cannot "watch" footage the same way a human does. It has to take each frame from a video and analyze the static images. It also cannot "hear" like a human, it needs to transcribe the audio and then analyze the text. The reusable entrypoint is \texttt{SKILL.md} in the project's Footage Intelligence skill folder. It links to an operating workflow and execution reference. A persistent Python environment, dependency records, media helper, and speech model are stored with the skill under Capstone. Project guidance directs future footage tasks to this entrypoint. This packaging preserves the procedure across episodes; the assistant still interprets evidence and incorporates user answers.
+
+The helper supports validated archive extraction, media scans, audio processing, descriptive labeling, and inventory checks. ZIP paths are checked before extraction, and existing media is not overwritten. Each asset receives a stable episode-specific ID. A label such as \texttt{S2E13-A022} remains fixed even when its description changes. Original filenames are retained in a mapping, and SHA-256 checksums distinguish a filename change from a change to media content.
+
+\subsection{Downloaded Analysis Libraries}
+The persistent environment uses Python 3.12 and the packages in Table~\ref{tab:libraries}. Pillow creates resized previews and contact sheets. The additional pillow-heif plugin, backed by libheif, makes the iPhone HEIC photographs readable by Pillow~\cite{pillowheif}. Thus, HEIC support supplies decoded pixels for inspection; it does not itself understand the photograph. FFmpeg, obtained through imageio-ffmpeg, extracts video frames, while PyAV reads media containers and decodes and resamples audio. NumPy handles audio arrays and signal-level calculations. Python's standard-library ZIP, JSON, CSV and hashing modules provide extraction, structured output and integrity checks without additional downloads.
+
+\begin{table}[t]
+\caption{Installed Footage Intelligence Analysis Components}
+\label{tab:libraries}
+\centering\footnotesize
+\begin{tabularx}{\columnwidth}{@{}l l X@{}}
+\toprule
+Component & Version & Role in this prototype \\
+\midrule
+Pillow & 13.0.0 & Image previews and contact sheets \\
+pillow-heif & 1.9.0 & Decode iPhone HEIC photographs \\
+imageio-ffmpeg & 0.8.2 & Supply FFmpeg executable \\
+FFmpeg & 9.0 & Extract sampled video frames \\
+PyAV (av) & 19.0.2 & Media metadata and audio decoding \\
+NumPy & 2.5.5 & Audio arrays and level analysis \\
+faster-whisper & 1.2.1 & Timestamped speech recognition \\
+CTranslate2 & 4.9.2 & Local model inference engine \\
+Whisper & small.en & Pretrained English speech model \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The speech model was downloaded separately from the Python packages and cached locally. ONNX Runtime 1.32.0 supports the voice-activity detection used by the transcription pipeline. Direct dependencies are pinned in \texttt{requirements.txt}; \texttt{environment-lock.txt} records the full installed environment, including supporting packages. These tools perform media processing locally. The assistant supplies semantic interpretation of the visual evidence; no custom video-understanding model was trained.
+
+\subsection{Visual and Audio Evidence}
+The initial visual pass used three previews per video followed by denser samples requested approximately every three seconds. The assistant inspected these sheets and all photographs. This approach establishes scene content but can miss fast actions and does not assess continuous motion like a human watching the video.
+
+Full audio tracks were decoded locally and transcribed using the English \texttt{small.en} Whisper model through faster-whisper, with CPU integer quantization, voice-activity detection, and word timestamps~\cite{radford2023,fasterwhisper}. Three unclear clips also received a comparison pass without voice-activity detection. Raw transcripts remain separate from user corrections. A disagreement between passes becomes a review question rather than an automatic caption. Direct listening and semantic classification of wind, music, engines, and other non-speech sounds have not been implemented.
+
+\subsection{Location and User Review}
+Location is necessary to explain where the boat went, not simply to label scenery. The workflow records available coordinates, reported accuracy, and creation timestamps per asset. A chronological timeline distinguishes boat scenes from driving and home scenes. Single location tags provide sparse waypoints; they cannot establish the actual route between recordings, distance traveled, speed, or whether the boat was anchored. Export timestamps and inaccurate coordinates can also distort chronology. Named waterways require a geographic check before being presented as independently established.
+
+The handoff includes a structured JSON inventory, readable Markdown and CSV versions, transcripts, a filename map, a location timeline, and a review queue. Questions identify a clip, approximate time window, uncertainty, and the consequence of leaving it unanswered. This allows the user to inspect selected portions rather than reconstruct the entire episode again. Resolved context is retained so subsequent agents do not repeatedly ask the same question. To quickly validate, a user can look at the title for a few clips, watch it, and confirm if the agent labeled them accurately.
+
+\section{Neuromarketing Strategist Construction}
+\subsection{Instructions and Source Preparation}
+I built the Strategist by configuring an assistant role, not by fine-tuning a new model. Its local \texttt{SKILL.md} specifies inputs, reasoning steps, source requirements, output files and ethical boundaries. It links to a design brief and a course-source reference containing section-level locators. The assistant reads these materials when acting as the Strategist; this is instruction-based grounding rather than a separately trained neural agent or an implemented vector-search database.
+
+The main framework sources are Morin's Week 5 \emph{Primal Triggers} and Week 8 \emph{Case Evidence} decks~\cite{morinweek5,morinweek8}. Week 5 supplies the six stimuli and catalysts; Week 8 explicitly identifies GAINS as personal, contrastable, tangible, primacy/recency, visual and emotional. I retain memorable as the broader Week 5 category and primacy/recency as a sequencing application. The decks also define strong/weak primal and rational appeal combinations: Persuaded, Confused, low/low Neutral or Indifferent, and Aroused. The instructions treat quadrant placement as a qualitative design hypothesis, not a measured neuroscore.
+
+My Week 8 essay on GAINS for 3NOAB and my NeuroMap midterm supplied prior applications and writing examples. My Week 11 and Week 12 essays informed the focus on alternative hooks, brand voice, bounded instructions and human review. These student essays are design inputs, not independent evidence that an intervention works. Episode facts instead come from the inventory, user corrections and the matched section of the Captions document.
+
+\subsection{Evidence and Decision Traceability}
+The reference notes distinguish lecture concepts, empirical findings and project predictions. Chua et al.'s tailored smoking-cessation study motivates testing self-relevance; it does not prove that viewer-centered boating narration produces the same neural or behavioral effects~\cite{chua2011}. Poker et al.'s two-item memory experiment provides a specific primacy result, not evidence of subscription conversion or a general recency effect~\cite{poker2023}. Lang and Dolcos et al. provide additional attention and emotional-memory grounding~\cite{lang2000,dolcos2004}. Numerical advertising uplifts in the slides are not adopted as forecasts for 3NOAB.
+
+To interact with the agent, the user is asked a series of short questions so the agent understands the story. The skill begins by establishing what the viewer gains, then requires a trace from viewer need to course concept, creative choice, supporting clip, expected response and observable test. It reviews all six GAINS categories but permits a category to be unused rather than invent material. Planned outputs are a natural script, footage-linked storyboard, structured decision record and separate sourced rationale. It distinguishes existing speech from new voiceover and protects the truthful hook promise. The instruction file has passed a structural check. For S2:E13, incremental discussion with me produced a script, storyboard and decision record; I approved the script, finding it sounding very similar to what I would have said. I had given it previous scripts so it seemed to mimic my style and cadence.
+
+\subsection{From Intuitive Editing to a Viewer Purpose}
+Previously, I selected footage largely according to what I thought would "look cool". The Strategist changes my starting question to what the viewer gains from watching. For S2:E13, the agent helped me choose a marina-focused purpose: help viewers understand a visit to Hope Springs Marina, its facilities, and the fishing pontoon experience. I may later show the video to marina staff when seeking support for future content. The catch and family prank can earn attention, while location and facility information deliver the educational promise. This translates course concepts about personal relevance, tangible evidence and emotional interest into explicit creative choices~\cite{morinweek5,morinweek8}. The change is a neuroscience-informed planning process; whether it improves viewer response remains to be tested.
+
+\section{Editor Implementation and CapCut Integration}
+\subsection{Construction and Execution Route}
+The Editor agent runs as a saved skill in the same Codex chat the user uses for the first two agents. It takes the downloaded footage, reviewed inventory, approved script, storyboard and strategy decisions and builds an editable CapCut timeline in the background. CapCut must be closed while Codex writes the project files; the user then opens it to review the result. My understanding when choosing the tools was that this CapCut integration was available through Codex rather than Claude Code Desktop, while Claude Code offered workflows with other video editors. I was already using Codex and CapCut, so I was happy to continue with that combination.
+
+The skill is supported by a workflow, an execution reference and episode-specific Python scripts. These preserve the mapping between timeline segments, asset IDs, source ranges and story beats. I also installed and authenticated the CapCut connection in Codex, but its cloud/Web tools were separate from the route used here: direct local project-file editing in CapCut 9.9. Loui's tutorial supplied the initial workflow example~\cite{louicapcut}. Codex inspected existing native JSON for structure and used the public pyCapCut audio serializers as additional format references~\cite{pycapcutformat}; no desktop-writing library was installed. The existing Python, Pillow/pillow-heif, PyAV, NumPy and faster-whisper environment supplied image conversion, decoding, transcription and measurements. Compatibility with other CapCut versions remains untested.
+
+\subsection{User Style and Iterative Assembly}
+The initial rough cut used a 9:16 canvas at $1440\times2560$ and 60 frames per second, following my preference for parts within three minutes. Its ten story beats produced 24 picture segments and a 118.4-second provisional timeline. Review changed the operating instructions: footage beneath narration should retain 25\% original audio, while original-only moments should retain 100\%; the family prank must include its ending. A subsequent revision reduced all eight still-photo placements to 1.5 seconds, my preferred pacing. These are user style choices, not empirically established persuasion effects.
+
+Trimming photographs shortened the picture timeline to 91.58 seconds and exposed passages that no longer fit the provisional narration windows. The Editor updated its guide and flagged these gaps rather than claiming the script fitted or accelerating the voice. Thumbnail branding remains season, episode and title in bold Bebas Neue. Export preferences remain 2K, 60 frames per second and bitrate setting 75, with AI Ultra HD, optical flow and Smart HDR off; export controls and rendering have not been implemented. Music was not added because the five-platform workflow needs a separate usage decision.
+
+\subsection{Recorded Narration and Picture Alignment}
+Normally, I record individual statements in Capcut wherever they need to go. This can be time consuming, especially trying to place them on the timeline in the right spots. I doubted the agent could handle a task like this, but I recorded everything at once to see if it could split it up and place it correctly. I recorded one continuous 96.69-second narration in Mac Voice Memos and exported it into the episode folder. macOS blocked direct access to the app's private storage, so this was a user handoff. The Editor decoded the file through PyAV into a 16 kHz mono array and transcribed it with the cached Whisper \texttt{small.en} model~\cite{radford2023,fasterwhisper}. This also avoided an incompatible filename-decoding argument between the installed PyAV and faster-whisper versions.
+
+Timestamped transcription identified ten story sections, with no obvious repeated takes. The Editor removed long between-section pauses and retained natural delivery, short breathing margins and improvised wording. It placed ten independently editable audio segments on a separate track, referencing one master copy rather than destructively splitting the original. Video coverage was adjusted to measured speech; all eight stills stayed at 1.5 seconds. The chair explanation, catch reaction and complete included prank remained free of narration overlap. An extra fish-deck shot and a longer prank lead-in supplied coverage where short stills could not support the spoken text.
+
+The resulting timeline contains 26 picture segments and ten narration clips and runs 86.38 seconds. The quiet recording received 180\% narration gain for this episode. A 16 kHz mono decoded-source sum peaked at approximately $-0.76$ dBFS with no samples at full scale. This is a limited signal-level check, not verified final stereo playback, perceptual loudness or direct model listening. I reviewed the timeline and said the result looked good. At this stage, the recording guide reported actual source and placement ranges, and captions were deferred until after the Evaluator review.
+
+\subsection{Media Access, Revision Integrity and Limits}
+The first desktop test requested media links despite correct existing paths. Adding imported-media bin entries did not eliminate the full-project prompt. Read-only inspection found CapCut file-access bookmarks for precisely the media I had manually linked, strongly suggesting authorization rather than incorrect labels. JPEG derivatives, video and the narration master were consolidated in one footage folder, with original HEIC/JPEG files retained. A newly introduced file may still require native picker authorization; automatic access for arbitrary media is not established. This is a documented workflow boundary, not a solved naming issue.
+
+Before applying a revision, scripts back up the latest project and project list and verify baseline checksums. Revisions preserve both root and nested timeline copies, source identities and unrelated projects. A shutdown-only timestamp was merged after checking that no substantive edit had changed. Validation checks source existence and ranges, contiguous picture coverage, material references, 1.5-second stills and absence of narration over protected original sound. User playback remains necessary for framing, breath boundaries, intelligibility and balance.
+
+The working scripts and revision records preserve implementation evidence but contain episode-specific selections; they are not a generic one-command editor. The skill now records the tested procedure and feedback for future episodes. The narrated timeline was accepted for evaluation; the later captioned revision is described below. Cover/export automation, broader compatibility and audience effects were not demonstrated.
+
+One thing that is very useful for me is I figured out how to handoff the workflow to my iPhone. I can export CapCut projects to my CapCut cloud Space, and then download to my iPhone and keep working on that familiar environment after the agent produces a timeline. 
+
+\section{Persuasion Evaluator Implementation}
+\subsection{Course-Grounded Instructions and Rubric}
+The fourth and final agent is accessed in the same chat as the other agents. It is saved as a local \texttt{SKILL.md}, a review rubric and a construction rationale. It uses the reviewed Week 5 and Week 8 sources already supplied to the Strategist~\cite{morinweek5,morinweek8}; no new model or software was installed. The rubric examines promise delivery, all six GAINS categories, primal/rational balance, clarity, truthful editing and brand fit. Week 5's memorable category and Week 8's primacy/recency application remain distinct. User preferences such as 1.5-second photographs are identified as production choices, not neuroscience findings.
+
+The Evaluator gives the user a report explaining how the video applies the neuromarketing principles from the course. It identifies what works well, where the message could be clearer, and what changes might strengthen the connection between the story and the viewer's benefit. Recommendations include timestamps and course concepts so the user can understand the reasoning and ask the Editor or Strategist to make changes. The report reviews the video's design; it does not measure how viewers actually respond.
+
+\subsection{First S2:E13 Reconstruction Review}
+The first trial used saved revision 4 rather than the Strategist's estimated storyboard times. It inspected 62 decoded source frames/stills across all 26 picture segments and projected the recorded narration's word timestamps onto the ten audio clips. Seeking was followed by decoding to the requested timestamp, rather than accepting a preceding keyframe. Source samples approximated static portrait framing; they were not frames rendered by CapCut. Baseline hashes confirmed that the review left the native draft unchanged.
+
+The report judged the marina-and-catfish promise substantially delivered in the inspected evidence. Its concrete recommendation was to align live-well imagery with the words: the first mention occurs around 35.38--36.64 seconds, while the matching photograph appears at 39.23--40.73 seconds. A later mention at approximately 53 seconds accompanies the fish-beside-shoe photograph. It proposed rearranging existing 1.5-second photographs without changing narration or original-audio moments. Two further findings requested focused listening for competing speech and optionally reinforcing the marina name at the close. No must-fix factual defect was established by the inspected evidence; this does not prove absence of all defects.
+
+I thought the Evaluator did a good job and found its report useful for deciding what to improve. I approved the changes described below, but I did not have time to test the video with other viewers. My feedback therefore reflects my own assessment, rather than evidence of improved audience understanding or persuasion. In future work, I plan to gather viewer feedback and test whether the recommended changes improve the video.
+
+\subsection{Editor Follow-up and Captioning}
+After I approved the recommendations, the Editor returned to the latest saved project, made another backup and applied the changes without reopening CapCut. It moved the first 1.5-second live-well photograph to 35.30--36.80 seconds, covering the feature description, and placed the second over the later live-well reference at 52.65--54.15 seconds. Splitting existing boat footage around the first photograph increased the picture count from 26 to 27 without changing narration or total duration. A separate ``Hope Springs Marina---Stafford, VA'' label was added over the last four seconds above the caption area.
+
+The Editor then created 54 independently editable timed caption blocks from the recorded narration's word timestamps and selected original dialogue, rather than copying the old script into arbitrary time windows. It used short one- or two-line phrases, bold white text with a black outline, and a separate placement for opening captions to avoid covering existing location text. Native text serialization used the public pyCapCut source as a format reference~\cite{pycapcutformat}; no library was installed. An SRT copy was saved as a portable subtitle handoff. No captions were permanently burned into the footage.
+
+Targeted transcription checks revisited the original chair explanation, catch reaction, family dialogue and an uncertain narration phrase. Conflicting recognition of a shouted name near the prank ending was marked as unclear speech rather than invented. Caption wording and appearance therefore remained editable for my final corrections. The suggested competing-speech check was not represented as completed listening: the assistant retained the mix I had approved, including 25\% background footage audio and 100\% original-only moments. That listening judgment remains a user task.
+
+Both native timeline copies were checked for valid references, non-overlapping caption ranges, continuous picture coverage, unchanged narration, eight 1.5-second photo placements and the complete prank ending. The revised mono signal check again peaked near $-0.76$ dBFS without full-scale samples. Static source-based caption-layout checks were approximate, not a CapCut render. I opened the revised project and accepted its appearance as essentially complete for my purposes. The final handoff contains 27 picture segments, ten narration segments, 54 caption blocks and the closing label, with runtime still 86.38 seconds. This demonstrates a user-reviewed editing loop, not measured audience effectiveness or a completed export.
+
+\section{Initial Case Study and Validation}
+\subsection{Working Through S2:E13}
+I started with footage from my visit to Hope Springs Marina in Stafford, where I tried a fishing pontoon and caught a large catfish. I gave the agent the downloaded album, which contained 16 videos and 13 photographs. The videos added up to 295.81 seconds, although two appeared to be different exports of the same approximately 66-second recording. Table~\ref{tab:evidence} summarizes what the agent processed.
+
+\begin{table}[t]
+\caption{Observed S2:E13 Processing Results}
+\label{tab:evidence}
+\centering\small
+\begin{tabularx}{\columnwidth}{@{}Xr@{}}
+\toprule
+Measure & Observation \\
+\midrule
+Video files / photographs & 16 / 13 \\
+Total video file runtime & 295.81 s \\
+Initial / denser video previews inspected & 48 / 118 \\
+Audio tracks machine-processed & 16 \\
+Files with machine-detected speech & 6 \\
+Videos with embedded GPS tags in initial check & 10 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The first inventory gave us something concrete to discuss, but it did not explain every clip the way I would. For example, the agent initially described A022 as me handling a fish beside a bucket. I explained that I was actually getting ready to run toward my mom and sisters with the fish as a prank, and that their reactions were the point of the clip. The agent updated the description and filename so the next agents would understand why I wanted to include it. I also clarified that A020 was about the marina's lounge, laundry and showers. Those explanations were saved as my context, rather than presented as exact words recovered from unclear audio.
+
+Adding audio analysis helped us find more of the story. A001 and its likely alternate A004 contained my explanation of the swivel chairs and fishing setup, which we could use alongside new voiceover. A002 included my first-cast celebration, but I later remembered the catch being closer to my second cast. We settled on ``one of my first casts'' in the narration instead of treating either account as an exact count. The footage showed the fish afterward; the sampled views did not establish that the cast or landing itself had been recorded.
+
+I also wanted the agent to use location information to understand where the boat had moved. It found GPS tags in ten videos, but some reported accuracy values were hundreds of meters or more, and the timestamps did not always give us a reliable trip chronology. We could use the points to suggest a broad marina--water--marina sequence, but not reconstruct an exact route. My spoken anchorage description remained my own account because those narration clips did not contain GPS tags. A later scan found raw GPS tags in twelve photographs, which had not yet been added to the reviewed movement summary.
+
+\subsection{What the Back-and-Forth Showed}
+The same process continued with the other agents. I talked through the marina-focused story with the Strategist and approved wording that sounded like me. When I reviewed the Editor's timeline, I asked for shorter photographs, background audio beneath my voiceover and the full ending of the prank. I then recorded the narration, and the Editor adjusted the pictures around it. The Evaluator's report gave us specific changes to make before adding captions. I could review each result and explain what needed to change instead of trying to specify the entire finished video in one prompt.
+
+The saved tools also helped keep those revisions organized. They rescanned all 29 files and processed the audio from all 16 videos, keeping raw analysis separate from my corrections. When the audio analysis was repeated, matching cached results were reused. File checks confirmed that the reviewed paths still existed and their checksums matched. A small test archive checked that extraction rejected paths outside the destination and refused to overwrite media, while labeling and rescanning preserved clip IDs, original filenames and a saved user correction.
+
+For me, the useful result was a workflow where the agent did the organizing and assembly, and I supplied context and reviewed the creative choices. The prank was a good example: the files and timestamps could be correct while the agent still missed what made the moment worth including. I accepted the final editable timeline, but I did not record comparable production times, calculate transcript or event-detection accuracy, or test viewer engagement. Those measurements remain future work; my experience here shows how the collaboration worked on this episode.
+
+\section{User Handoff and Remaining Manual Work}
+After the final timeline is delivered, the user must still perform the remaining finishing steps:
+\begin{enumerate}
+\item Make the final playback and caption corrections, including uncertain dialogue and any text placement needing adjustment
+\item Create/select the thumbnail using the season number, episode number and title in my bold Bebas Neue treatment, adjusting placement for platform crops where needed.
+\item Export from CapCut using preferred settings: 2K, 60 frames per second and bitrate setting 75, with AI Ultra HD, optical flow and Smart HDR disabled. These remain manual settings, not verified automated export controls.
+\item Prepare platform-specific captions/descriptions and music where needed, then post to Instagram, Facebook, YouTube Shorts, TikTok and Snapchat using the existing workflow.
+\end{enumerate}
+The system has not performed these final delivery actions. Recording the voiceover and resolving native media-access prompts also required my participation earlier. This boundary is part of the result: the four saved roles support a human-led workflow rather than eliminate user judgment. Optional CapCut Space transfer permits a phone continuation in principle~\cite{capcutdevices}, but that round trip was not tested in this case.
+
+
+\section{Future Work}
+\subsection{Posting Across Platforms}
+One of the next agents I would like to build would handle posting the finished video across Instagram, Facebook, YouTube Shorts, TikTok and Snapchat. Even after the editing is done, uploading the same video, adding thumbnails, adjusting captions and descriptions, and choosing music for each platform can be annoying and time-consuming. I would like to prepare the video and its information once, review the platform-specific versions, and have an agent take care of the repetitive posting steps after my approval. This was not implemented in the current project, but it would address another part of the workflow that makes it difficult for me to post consistently.
+
+\subsection{Comparing Two Versions of the Video}
+I also want to make two versions of the same episode: one deliberately using the neuromarketing techniques from this course and one edited without those explicit instructions, closer to how I would normally make a video. I would use the same footage and keep the length, information and production quality as similar as possible, then show both versions to other people and ask which they prefer and why. I would also ask what they remember about the location and whether either version makes them want to watch another episode. Showing the videos in different orders would help reduce the chance that people prefer one simply because they saw it first.
+
+This would give me feedback beyond my own opinion of the result. A small test with friends and family would be a useful starting point, although their familiarity with me could influence their answers. The goal would be to find out whether the deliberate neuromarketing choices make the video clearer or more appealing, rather than assume that using the course terminology means the video is better. This comparison would test the editing strategy separately from whether AI makes production faster.
+
+\section{Ethical Considerations}
+One concern I have about AI video editing is the amount of repetitive, low-effort content often called "AI slop" that has surged across social media platforms. These videos are completely generated for advertising or just "brainrot." I do not want 3NOAB to become part of that. My goal is not just to produce more videos, but to give viewers useful information about places I have actually visited and boating experiences I have had. The hook should deliver on its promise, and the editing should help explain what happened rather than invent excitement or make unsupported claims. For me, AI is useful when it helps communicate my own experience, not when it replaces that experience with generic content.
+
+There is also a personal tradeoff. Filming, choosing clips and putting a story together are part of the fun, and having AI do more of that work can feel like some of the enjoyment is being taken away. I still want the videos to feel like mine. I realized when editing, I can stop whenever I want to take over if it feels like it is getting away from me. Any user can decide which parts to delegate, change the agent's suggestions, or just stop using AI whenever. Saving time is valuable, but I do not have to automate every part of a hobby and business that I enjoy.
+
+\section{Conclusion}
+\project{} now links footage evidence, course-grounded strategy, desktop timeline assembly, recorded narration, a concrete persuasion review and Editor follow-up with captions. In S2:E13, user feedback shaped the story, photo pacing, audio balance and preserved action endings. The Evaluator's timestamped report led to fixing image alignment and a closing place label. The Editor delivered a user-reviewed 86.38-second project with 27 picture segments, ten narration clips and 54 editable captions. Thumbnail creation, final corrections, export and posting was left to the user. The demonstrated result is a reviewable human-supervised production workflow.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,528 @@
+{
+  "episode_id": "S2E13",
+  "review_id": "PE-S2E13-R004-001",
+  "reviewed_revision": 4,
+  "review_date": "2026-12-10",
+  "scope": "pre-caption reconstruction review, not final playback",
+  "baseline_paths": {
+    "note": "Private native project and media are not distributed. Paths/checksums omitted from this public report example."
+  },
+  "coverage": {
+    "inspected_segment_ranges": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "asset_id": "S2E13-A005",
+        "beat_id": "B01"
+      },
+      {
+        "start": 3.0,
+        "end": 5.083333,
+        "asset_id": "S2E13-A008",
+        "beat_id": "B01"
+      },
+      {
+        "start": 5.083333,
+        "end": 6.883333,
+        "asset_id": "S2E13-A002",
+        "beat_id": "B01"
+      },
+      {
+        "start": 6.883333,
+        "end": 13.883333,
+        "asset_id": "S2E13-A007",
+        "beat_id": "B02"
+      },
+      {
+        "start": 13.883333,
+        "end": 15.383333,
+        "asset_id": "S2E13-A009",
+        "beat_id": "B02"
+      },
+      {
+        "start": 15.383333,
+        "end": 18.716666,
+        "asset_id": "S2E13-A005",
+        "beat_id": "B02"
+      },
+      {
+        "start": 18.716666,
+        "end": 25.249999,
+        "asset_id": "S2E13-A020",
+        "beat_id": "B03"
+      },
+      {
+        "start": 25.249999,
+        "end": 29.933332,
+        "asset_id": "S2E13-A008",
+        "beat_id": "B04"
+      },
+      {
+        "start": 29.933332,
+        "end": 33.733332,
+        "asset_id": "S2E13-A001",
+        "beat_id": "B04"
+      },
+      {
+        "start": 33.733332,
+        "end": 36.733332,
+        "asset_id": "S2E13-A011",
+        "beat_id": "B05"
+      },
+      {
+        "start": 36.733332,
+        "end": 39.233332,
+        "asset_id": "S2E13-A001",
+        "beat_id": "B05"
+      },
+      {
+        "start": 39.233332,
+        "end": 40.733332,
+        "asset_id": "S2E13-A017",
+        "beat_id": "B05"
+      },
+      {
+        "start": 40.733332,
+        "end": 46.449999,
+        "asset_id": "S2E13-A002",
+        "beat_id": "B06"
+      },
+      {
+        "start": 46.449999,
+        "end": 47.949999,
+        "asset_id": "S2E13-A019",
+        "beat_id": "B06"
+      },
+      {
+        "start": 47.949999,
+        "end": 48.999999,
+        "asset_id": "S2E13-A002",
+        "beat_id": "B06"
+      },
+      {
+        "start": 48.999999,
+        "end": 50.499999,
+        "asset_id": "S2E13-A017",
+        "beat_id": "B07"
+      },
+      {
+        "start": 50.499999,
+        "end": 52.649999,
+        "asset_id": "S2E13-A002",
+        "beat_id": "B07"
+      },
+      {
+        "start": 52.649999,
+        "end": 54.149999,
+        "asset_id": "S2E13-A013",
+        "beat_id": "B07"
+      },
+      {
+        "start": 54.149999,
+        "end": 61.216666,
+        "asset_id": "S2E13-A014",
+        "beat_id": "B08"
+      },
+      {
+        "start": 61.216666,
+        "end": 62.716666,
+        "asset_id": "S2E13-A009",
+        "beat_id": "B08"
+      },
+      {
+        "start": 62.716666,
+        "end": 64.216666,
+        "asset_id": "S2E13-A023",
+        "beat_id": "B09"
+      },
+      {
+        "start": 64.216666,
+        "end": 68.083332,
+        "asset_id": "S2E13-A022",
+        "beat_id": "B09"
+      },
+      {
+        "start": 68.083332,
+        "end": 70.183332,
+        "asset_id": "S2E13-A022",
+        "beat_id": "B09"
+      },
+      {
+        "start": 70.183332,
+        "end": 78.416665,
+        "asset_id": "S2E13-A022",
+        "beat_id": "B09"
+      },
+      {
+        "start": 78.416665,
+        "end": 84.883332,
+        "asset_id": "S2E13-A014",
+        "beat_id": "B10"
+      },
+      {
+        "start": 84.883332,
+        "end": 86.383332,
+        "asset_id": "S2E13-A009",
+        "beat_id": "B10"
+      }
+    ],
+    "decoded_frame_or_still_samples": 62,
+    "contact_sheets": 7,
+    "evidence_types": [
+      "native_timeline_metadata",
+      "source_frame_and_still_samples",
+      "recorded_machine_transcript",
+      "source_audio_machine_transcripts",
+      "creator_corrections",
+      "previous_mono_mix_measurements"
+    ],
+    "direct_listening": false,
+    "rendered_video_reviewed": false,
+    "gaps": [
+      "Continuous motion and inter-frame events",
+      "Final CapCut rendering/crop/effects fidelity",
+      "Actual stereo mix intelligibility and cut/breath sound",
+      "Caption accuracy/readability/synchrony (not added yet)",
+      "Actual viewer comprehension/recall/behavior"
+    ]
+  },
+  "criteria": [
+    {
+      "criterion_id": "promise_delivery",
+      "status": "supported_in_inspected_evidence",
+      "evidence_summary": "Opening names a first marina visit and catch. Lounge, fishing setup, fish reveal and personal return motivation pay off that scope. It does not promise to show the cast/landing.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "personal",
+      "status": "supported_in_inspected_evidence",
+      "evidence_summary": "First-visit facilities and fishing features provide an identifiable benefit for viewers curious about the location or boat. No need to insert an artificial viewer pain.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "contrastable",
+      "status": "supported_in_inspected_evidence",
+      "evidence_summary": "Wooded arrival and comparison with ordinary pontoons give a meaningful experience/boat contrast without a fabricated before/after.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "tangible",
+      "status": "supported_in_inspected_evidence",
+      "evidence_summary": "Named marina, visible lounge/chair/live well and specific creator-reported amenities support concrete value. Tighten feature-to-picture timing.",
+      "finding_ids": [
+        "PE-S2E13-001"
+      ]
+    },
+    {
+      "criterion_id": "memorable_primacy_recency",
+      "status": "supported_in_inspected_evidence",
+      "evidence_summary": "Place-and-catch opening and nature-based close are linked; repeating the name at the close is optional. Actual recall is not measured.",
+      "finding_ids": [
+        "PE-S2E13-003"
+      ]
+    },
+    {
+      "criterion_id": "visual",
+      "status": "needs_revision",
+      "evidence_summary": "Inspected imagery supports the story, but live-well picture/word alignment can be improved in two beats.",
+      "finding_ids": [
+        "PE-S2E13-001"
+      ]
+    },
+    {
+      "criterion_id": "emotional",
+      "status": "supported_in_inspected_evidence",
+      "evidence_summary": "Existing catch reaction and creator-confirmed family prank remain, then the sequence returns to nature. This is content evidence, not a viewer emotion measurement.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "primal_rational_balance",
+      "status": "supported_in_inspected_evidence",
+      "evidence_summary": "The design pairs catch/family interest with understandable place and boat information. It aims at strong/strong in course terms; no actual viewer quadrant is assigned.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "clarity_pacing",
+      "status": "uncertain_not_assessed",
+      "evidence_summary": "Recorded narration fits the picture ranges and original-only moments remain protected; motion, mix intelligibility and fast-still comprehension need playback/viewer evidence.",
+      "finding_ids": [
+        "PE-S2E13-002"
+      ]
+    },
+    {
+      "criterion_id": "credibility_brand_fit",
+      "status": "supported_in_inspected_evidence",
+      "evidence_summary": "Creator experience, bounded catch wording, intact family moment and natural recorded delivery are preserved. No danger, sponsorship, exact GPS route or fish-health claim is promoted in the selected narration. Transcript accuracy remains provisional.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "PE-S2E13-001",
+      "priority": "recommended",
+      "criterion": "visual_tangible_alignment",
+      "status": "needs_revision",
+      "timeline_start_seconds": 33.733333,
+      "timeline_end_seconds": 54.15,
+      "specific_ranges": [
+        {
+          "start": 35.376667,
+          "end": 36.636667,
+          "description": "live well / ruler words while A011 is visible"
+        },
+        {
+          "start": 39.233333,
+          "end": 40.733333,
+          "description": "A017 live-well photo currently appears later"
+        },
+        {
+          "start": 52.65,
+          "end": 54.15,
+          "description": "A013 fish-beside-shoe image while the proper-live-well phrase occurs"
+        }
+      ],
+      "beat_ids": [
+        "B05",
+        "B07"
+      ],
+      "decision_ids": [
+        "D04",
+        "D05"
+      ],
+      "asset_ids": [
+        "S2E13-A011",
+        "S2E13-A001",
+        "S2E13-A017",
+        "S2E13-A013"
+      ],
+      "observation": "The B05 live-well/ruler phrase is projected to approximately 35.38–36.64s; the matching A017 photo appears at 39.23–40.73s. At 52.96–53.42s the second live-well phrase accompanies A013 (fish beside shoe), not A017.",
+      "evidence_types": [
+        "native_timeline_metadata",
+        "accurately_decoded_source_samples",
+        "machine_word_timestamps"
+      ],
+      "evidence_paths": [
+        "frame_coverage.json",
+        "contact_03.jpg",
+        "contact_05.jpg",
+        "projected_narration_words.json"
+      ],
+      "course_sources": [
+        {
+          "url": "https://gamma.app/docs/NeuroAI-week-5-Primal-Triggers-ugasj7vddzglxtu?mode=doc",
+          "locator": "The 6 Primal Stimuli",
+          "concepts": [
+            "tangible",
+            "visual"
+          ]
+        },
+        {
+          "url": "https://gamma.app/docs/NeuroAI-week-8-Case-Evidence-ueymjmsfb8uflve?mode=doc",
+          "locator": "Summary of Stimulus GAINS",
+          "concepts": [
+            "tangible",
+            "visual"
+          ]
+        }
+      ],
+      "viewer_consequence_inference": "Matching the named feature to its actual image may make the boat benefit easier to understand. No comprehension gain is measured.",
+      "proposed_revision": "Move the existing 1.5-second A017 photo in B05 to cover approximately 35.30–36.80s, reshuffling existing video around it without changing beat duration. In B07 put A017 in the final 1.5-second position (52.65–54.15s) and move A013 to the earlier still position.",
+      "owner": "Editor",
+      "preservation_constraints": [
+        "Every photo remains 1.5 seconds",
+        "Preserve recorded narration, beat durations, 25%/100% audio defaults and all original-only inserts",
+        "Do not fabricate a new feature shot"
+      ],
+      "acceptance_check": "Updated native timeline places A017 over both live-well mentions; inspect the actual composed framing and confirm the ruler/fish remain visible. Verify no timeline-duration or original-audio change.",
+      "observation_confidence": "High for file-level ordering; medium for exact word boundaries because ASR is provisional",
+      "predicted_persuasion_confidence": "Unmeasured hypothesis",
+      "state": "implemented_pending_review",
+      "creator_authorization": {
+        "date": "2026-12-10",
+        "instruction": "Make evaluator-recommended changes and add captions."
+      },
+      "implementation": {
+        "revision": 5,
+        "file_level_check": "A017 appears at 35.30–36.80s and 52.65–54.15s; all photos remain 1.5s; audio timings and duration unchanged.",
+        "actual_composed_frame_review": "pending creator playback"
+      }
+    },
+    {
+      "finding_id": "PE-S2E13-002",
+      "priority": "recommended",
+      "criterion": "clarity_audio",
+      "status": "uncertain_not_assessed",
+      "timeline_start_seconds": 5.083333,
+      "timeline_end_seconds": 46.45,
+      "specific_ranges": [
+        {
+          "start": 5.083333,
+          "end": 6.883333,
+          "description": "opening VO over A002 source 3–4.8s at 25%"
+        },
+        {
+          "start": 40.733333,
+          "end": 46.45,
+          "description": "catch VO over A002 source 3–8.72s at 25%"
+        }
+      ],
+      "beat_ids": [
+        "B01",
+        "B06"
+      ],
+      "decision_ids": [
+        "D01",
+        "D05"
+      ],
+      "asset_ids": [
+        "S2E13-A002"
+      ],
+      "observation": "A002 original speech (including the machine-transcribed reference to the previous video) remains beneath new narration at 25% in two ranges. This is intentional mixing, not proof of a defect. The creator has already accepted the overall balance.",
+      "evidence_types": [
+        "native_timeline_metadata",
+        "source_machine_transcript",
+        "creator_feedback",
+        "mono_audio_level_measurements"
+      ],
+      "evidence_paths": [
+        "../audio_review.md",
+        "../editor/revisions/r004/audio_mix_checks.json"
+      ],
+      "course_sources": [
+        {
+          "url": "https://gamma.app/docs/NeuroAI-week-5-Primal-Triggers-ugasj7vddzglxtu?mode=doc",
+          "locator": "Persuasion Catalysts",
+          "concepts": [
+            "clarity",
+            "brevity"
+          ]
+        },
+        {
+          "url": "https://gamma.app/docs/NeuroAI-week-8-Case-Evidence-ueymjmsfb8uflve?mode=doc",
+          "locator": "The Importance of Research Questions",
+          "concepts": [
+            "observable_test"
+          ]
+        }
+      ],
+      "viewer_consequence_inference": "Two simultaneous speech streams could compete; the reviewer has not listened and cannot establish that they do here.",
+      "proposed_revision": "Focused playback check only. If the narration is already easy to follow, keep the current mix. If not, select a less speech-heavy source window or discuss a localized adjustment; do not globally mute or lower the creator's 25% ambience default.",
+      "owner": "creator",
+      "preservation_constraints": [
+        "Preserve approved overall audio character",
+        "Retain full-volume original-only reactions",
+        "No mix change without a demonstrated listening problem"
+      ],
+      "acceptance_check": "On ordinary playback, confirm that the new opening/catch narration is easy to follow despite the background speech. Record creator confirmation or a specific problematic phrase before requesting an Editor change.",
+      "observation_confidence": "High that tracks overlap; intelligibility not assessed",
+      "predicted_persuasion_confidence": "Unmeasured hypothesis",
+      "state": "deferred",
+      "creator_authorization": {
+        "date": "2026-12-10",
+        "instruction": "Make evaluator-recommended changes and add captions."
+      },
+      "implementation": {
+        "revision": 5,
+        "reason": "Finding requested a listening check, not an automatic change. No direct listening available; creator-approved 25%/100% mix retained. Machine overlap and mono peak check do not settle intelligibility."
+      }
+    },
+    {
+      "finding_id": "PE-S2E13-003",
+      "priority": "optional",
+      "criterion": "primacy_recency_attribution",
+      "status": "supported_in_inspected_evidence",
+      "timeline_start_seconds": 78.416667,
+      "timeline_end_seconds": 86.383333,
+      "specific_ranges": [],
+      "beat_ids": [
+        "B10"
+      ],
+      "decision_ids": [
+        "D08"
+      ],
+      "asset_ids": [
+        "S2E13-A014",
+        "S2E13-A009"
+      ],
+      "observation": "The close returns to nature, mentions marina facilities and invites viewers to follow. It does not repeat Hope Springs Marina by name; the name is present in the opening narration and existing source text. The promise is not broken.",
+      "evidence_types": [
+        "native_timeline_metadata",
+        "recorded_machine_transcript",
+        "decoded_source_samples"
+      ],
+      "evidence_paths": [
+        "contact_07.jpg",
+        "../editor/voiceover_guide.md"
+      ],
+      "course_sources": [
+        {
+          "url": "https://gamma.app/docs/NeuroAI-week-8-Case-Evidence-ueymjmsfb8uflve?mode=doc",
+          "locator": "Key Takeaways: Week 8",
+          "concepts": [
+            "primacy_recency"
+          ]
+        },
+        {
+          "url": "https://gamma.app/docs/NeuroAI-week-5-Primal-Triggers-ugasj7vddzglxtu?mode=doc",
+          "locator": "The 6 Primal Stimuli",
+          "concepts": [
+            "memorable"
+          ]
+        }
+      ],
+      "viewer_consequence_inference": "A short final location label might connect the emotional takeaway to the named marina. This does not establish improved recall.",
+      "proposed_revision": "Consider a brief Hope Springs Marina — Stafford, VA label over the last few seconds during the later text/caption stage. Keep the current voiceover and shot durations; this is optional, not a new promise or necessary rerecord.",
+      "owner": "Editor",
+      "preservation_constraints": [
+        "Do not cover the main visual subject or future captions",
+        "Keep final photo at 1.5 seconds and preserve natural narration",
+        "Do not imply sponsorship"
+      ],
+      "acceptance_check": "If chosen, label is readable and unobstructive in the composed final edit. A later viewer recall question can test the attribution hypothesis.",
+      "observation_confidence": "High for name placement in inspected text and frames",
+      "predicted_persuasion_confidence": "Unmeasured hypothesis",
+      "state": "implemented_pending_review",
+      "creator_authorization": {
+        "date": "2026-12-10",
+        "instruction": "Make evaluator-recommended changes and add captions."
+      },
+      "implementation": {
+        "revision": 5,
+        "file_level_check": "Separate closing label track spans last four seconds above the caption area.",
+        "actual_render_review": "pending creator playback"
+      }
+    }
+  ],
+  "overall_design_assessment": {
+    "conclusion": "Marina-first promise substantially delivered in inspected evidence. Recommend a small live-well alignment change, a focused audio playback check and an optional closing location label; no must-fix factual defect established.",
+    "measured_persuasion": false,
+    "same_assistant_not_independent": true,
+    "readiness": "Suitable for creator discussion of these recommendations; final-delivery readiness unassessed."
+  },
+  "deferred_checks": [
+    "Correct captions from the actual recording; verify Hope Springs, Stafford, live well and uncertain ASR wording.",
+    "Review caption timing, reading load and occlusion on the actual composed edit.",
+    "Inspect motion, final picture framing and actual listening around the original-only inserts and narration joins.",
+    "Recheck any accepted edits against the new revision."
+  ],
+  "viewer_test_proposals": [
+    {
+      "question": "What marina was visited and what two facilities/features do you recall?",
+      "purpose": "Separate catch/prank memory from informational benefit and location recall.",
+      "design_note": "Exploratory creator feedback is not a controlled audience test."
+    },
+    {
+      "question": "What did the opening lead you to expect, and did the episode deliver it?",
+      "purpose": "Test promise delivery rather than assume it from a rubric."
+    },
+    {
+      "question": "After the epilogue, what would bring the creator back?",
+      "purpose": "Check whether nature remains the final takeaway instead of only the prank."
+    }
+  ],
+  "creator_feedback": {
+    "date": "2026-12-10",
+    "feedback": "Evaluator is good; concrete report output is useful",
+    "scope": "Acceptance of evaluator workflow/report, not automatic approval or implementation of individual findings"
+  }
+}

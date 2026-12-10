@@ -1,0 +1,406 @@
+{
+  "schema_version": "1.0",
+  "episode_id": "S2E13",
+  "status": "draft_for_creator_review_not_ready_to_render",
+  "voiceover_word_count": 256,
+  "estimated_duration_seconds": 118.4,
+  "duration_basis": "145 wpm narration estimate plus provisional original-audio allocations",
+  "beats": [
+    {
+      "beat_id": "B01",
+      "title": "Opening",
+      "proposed_timeline_start_seconds": 0,
+      "estimated_duration_seconds": 8.3,
+      "timing_status": "word_count_estimate_not_locked_to_recorded_voiceover",
+      "voiceover": "Here’s what my first visit to Hope Springs Marina in Stafford was like—and what I caught from a fishing pontoon.",
+      "audio_mode": "new_voiceover",
+      "original_audio_instruction": null,
+      "sources": [
+        {
+          "asset_id": "S2E13-A005",
+          "filename": "S2E13-A005 - Hope Springs Marina grounds.mp4",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A005 - Hope Springs Marina grounds.mp4",
+          "source_start_seconds": 0,
+          "source_end_seconds": 4,
+          "selection_status": "approximate_review_window",
+          "not_a_verified_final_cut": true
+        },
+        {
+          "asset_id": "S2E13-A008",
+          "filename": "S2E13-A008 - Pontoon overview at dock.MOV",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A008 - Pontoon overview at dock.MOV",
+          "source_start_seconds": 0,
+          "source_end_seconds": 3,
+          "selection_status": "approximate_review_window",
+          "not_a_verified_final_cut": true
+        },
+        {
+          "asset_id": "S2E13-A002",
+          "filename": "S2E13-A002 - Catfish on deck and boat pan.mov",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A002 - Catfish on deck and boat pan.mov",
+          "source_start_seconds": 0,
+          "source_end_seconds": 1,
+          "selection_status": "approximate_review_window",
+          "not_a_verified_final_cut": true
+        }
+      ],
+      "decision_ids": [
+        "D01"
+      ],
+      "caption_instruction": "Create final captions from recorded voiceover and verified original speech; never blindly use machine text.",
+      "review_flags": []
+    },
+    {
+      "beat_id": "B02",
+      "title": "Arriving",
+      "proposed_timeline_start_seconds": 8.3,
+      "estimated_duration_seconds": 16.1,
+      "timing_status": "word_count_estimate_not_locked_to_recorded_voiceover",
+      "voiceover": "The drive in felt like a different world. You turn onto Hope Road and suddenly it’s just trees. My friends were supposed to come, but it rained that morning and nobody made it. I decided to head out anyway.",
+      "audio_mode": "new_voiceover",
+      "original_audio_instruction": null,
+      "sources": [
+        {
+          "asset_id": "S2E13-A007",
+          "filename": "S2E13-A007 - Wooded approach road.MOV",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A007 - Wooded approach road.MOV",
+          "source_start_seconds": 0,
+          "source_end_seconds": 6,
+          "selection_status": "approximate_review_window",
+          "not_a_verified_final_cut": true
+        },
+        {
+          "asset_id": "S2E13-A009",
+          "filename": "S2E13-A009 - Marina docks and kayaks.HEIC",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A009 - Marina docks and kayaks.HEIC",
+          "source_start_seconds": null,
+          "source_end_seconds": null,
+          "selection_status": "still_image",
+          "not_a_verified_final_cut": true
+        },
+        {
+          "asset_id": "S2E13-A005",
+          "filename": "S2E13-A005 - Hope Springs Marina grounds.mp4",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A005 - Hope Springs Marina grounds.mp4",
+          "source_start_seconds": 6,
+          "source_end_seconds": 12,
+          "selection_status": "approximate_review_window",
+          "not_a_verified_final_cut": true
+        }
+      ],
+      "decision_ids": [
+        "D02"
+      ],
+      "caption_instruction": "Create final captions from recorded voiceover and verified original speech; never blindly use machine text.",
+      "review_flags": []
+    },
+    {
+      "beat_id": "B03",
+      "title": "Marina facilities",
+      "proposed_timeline_start_seconds": 24.4,
+      "estimated_duration_seconds": 9.1,
+      "timing_status": "word_count_estimate_not_locked_to_recorded_voiceover",
+      "voiceover": "The marina had this huge lounge with plenty of seating and space to spread out. They also had laundry and clean showers.",
+      "audio_mode": "new_voiceover",
+      "original_audio_instruction": null,
+      "sources": [
+        {
+          "asset_id": "S2E13-A020",
+          "filename": "S2E13-A020 - Marina lounge and exit.MOV",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A020 - Marina lounge and exit.MOV",
+          "source_start_seconds": 0,
+          "source_end_seconds": 6,
+          "selection_status": "approximate_review_window",
+          "not_a_verified_final_cut": true
+        },
+        {
+          "asset_id": "S2E13-A005",
+          "filename": "S2E13-A005 - Hope Springs Marina grounds.mp4",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A005 - Hope Springs Marina grounds.mp4",
+          "source_start_seconds": 12,
+          "source_end_seconds": 16.4,
+          "selection_status": "approximate_review_window",
+          "not_a_verified_final_cut": true
+        }
+      ],
+      "decision_ids": [
+        "D03"
+      ],
+      "caption_instruction": "Create final captions from recorded voiceover and verified original speech; never blindly use machine text.",
+      "review_flags": []
+    },
+    {
+      "beat_id": "B04",
+      "title": "Fishing pontoon",
+      "proposed_timeline_start_seconds": 33.5,
+      "estimated_duration_seconds": 10.6,
+      "timing_status": "word_count_estimate_not_locked_to_recorded_voiceover",
+      "voiceover": "I’d been on plenty of pontoons before, but never one set up for fishing like this.",
+      "audio_mode": "new_voiceover_with_original_insert",
+      "original_audio_instruction": "A001 approximately 20.64–24.22s: swivel-chair explanation; audition and trim the complete phrase before use.",
+      "sources": [
+        {
+          "asset_id": "S2E13-A008",
+          "filename": "S2E13-A008 - Pontoon overview at dock.MOV",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A008 - Pontoon overview at dock.MOV",
+          "source_start_seconds": 0,
+          "source_end_seconds": 6,
+          "selection_status": "approximate_review_window",
+          "not_a_verified_final_cut": true
+        },
+        {
+          "asset_id": "S2E13-A001",
+          "filename": "S2E13-A001 - Fishing pontoon and open water.mp4",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A001 - Fishing pontoon and open water.mp4",
+          "source_start_seconds": 20.64,
+          "source_end_seconds": 24.22,
+          "selection_status": "approximate_review_window",
+          "not_a_verified_final_cut": true
+        }
+      ],
+      "decision_ids": [
+        "D04"
+      ],
+      "caption_instruction": "Create final captions from recorded voiceover and verified original speech; never blindly use machine text.",
+      "review_flags": [
+        "Original audio needs auditioning before captions/cuts."
+      ]
+    },
+    {
+      "beat_id": "B05",
+      "title": "Fishing features",
+      "proposed_timeline_start_seconds": 44.1,
+      "estimated_duration_seconds": 10.8,
+      "timing_status": "word_count_estimate_not_locked_to_recorded_voiceover",
+      "voiceover": "It had rod holders and a live well with a ruler to measure your catch. For a morning of fishing, this was a pretty cool setup.",
+      "audio_mode": "new_voiceover",
+      "original_audio_instruction": null,
+      "sources": [
+        {
+          "asset_id": "S2E13-A011",
+          "filename": "S2E13-A011 - Pontoon fishing area at dock.MOV",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A011 - Pontoon fishing area at dock.MOV",
+          "source_start_seconds": 3,
+          "source_end_seconds": 6,
+          "selection_status": "approximate_review_window",
+          "not_a_verified_final_cut": true
+        },
+        {
+          "asset_id": "S2E13-A017",
+          "filename": "S2E13-A017 - Fish in livewell-like compartment.HEIC",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A017 - Fish in livewell-like compartment.HEIC",
+          "source_start_seconds": null,
+          "source_end_seconds": null,
+          "selection_status": "still_image",
+          "not_a_verified_final_cut": true
+        }
+      ],
+      "decision_ids": [
+        "D04"
+      ],
+      "caption_instruction": "Create final captions from recorded voiceover and verified original speech; never blindly use machine text.",
+      "review_flags": []
+    },
+    {
+      "beat_id": "B06",
+      "title": "The catch",
+      "proposed_timeline_start_seconds": 54.9,
+      "estimated_duration_seconds": 11.4,
+      "timing_status": "word_count_estimate_not_locked_to_recorded_voiceover",
+      "voiceover": "I had this fat green worm-looking lure my friend gave me, and on one of my first casts I pulled in this huge catfish.",
+      "audio_mode": "new_voiceover_with_original_insert",
+      "original_audio_instruction": "A002 approximately 1.98–2.82s: “let’s go” only. Exclude conflicting “first cast” claim; confirm clean audio boundary.",
+      "sources": [
+        {
+          "asset_id": "S2E13-A002",
+          "filename": "S2E13-A002 - Catfish on deck and boat pan.mov",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A002 - Catfish on deck and boat pan.mov",
+          "source_start_seconds": 0,
+          "source_end_seconds": 6,
+          "selection_status": "approximate_review_window",
+          "not_a_verified_final_cut": true
+        },
+        {
+          "asset_id": "S2E13-A019",
+          "filename": "S2E13-A019 - Holding the catch portrait.HEIC",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A019 - Holding the catch portrait.HEIC",
+          "source_start_seconds": null,
+          "source_end_seconds": null,
+          "selection_status": "still_image",
+          "not_a_verified_final_cut": true
+        }
+      ],
+      "decision_ids": [
+        "D05"
+      ],
+      "caption_instruction": "Create final captions from recorded voiceover and verified original speech; never blindly use machine text.",
+      "review_flags": [
+        "Original audio needs auditioning before captions/cuts."
+      ]
+    },
+    {
+      "beat_id": "B07",
+      "title": "Live well payoff",
+      "proposed_timeline_start_seconds": 66.3,
+      "estimated_duration_seconds": 9.9,
+      "timing_status": "word_count_estimate_not_locked_to_recorded_voiceover",
+      "voiceover": "That ended up being my only catch of the day, but for once I actually had a proper live well to put him in.",
+      "audio_mode": "new_voiceover",
+      "original_audio_instruction": null,
+      "sources": [
+        {
+          "asset_id": "S2E13-A017",
+          "filename": "S2E13-A017 - Fish in livewell-like compartment.HEIC",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A017 - Fish in livewell-like compartment.HEIC",
+          "source_start_seconds": null,
+          "source_end_seconds": null,
+          "selection_status": "still_image",
+          "not_a_verified_final_cut": true
+        },
+        {
+          "asset_id": "S2E13-A013",
+          "filename": "S2E13-A013 - Catfish beside shoe.JPG",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A013 - Catfish beside shoe.JPG",
+          "source_start_seconds": null,
+          "source_end_seconds": null,
+          "selection_status": "still_image",
+          "not_a_verified_final_cut": true
+        }
+      ],
+      "decision_ids": [
+        "D05"
+      ],
+      "caption_instruction": "Create final captions from recorded voiceover and verified original speech; never blindly use machine text.",
+      "review_flags": []
+    },
+    {
+      "beat_id": "B08",
+      "title": "Short exploration",
+      "proposed_timeline_start_seconds": 76.2,
+      "estimated_duration_seconds": 15.3,
+      "timing_status": "word_count_estimate_not_locked_to_recorded_voiceover",
+      "voiceover": "I explored a little more after that, but didn’t go far. I even spotted a dog out on a little boat. I only had the boat for the morning, so it was time to bring it back.",
+      "audio_mode": "new_voiceover",
+      "original_audio_instruction": null,
+      "sources": [
+        {
+          "asset_id": "S2E13-A014",
+          "filename": "S2E13-A014 - Small boat across water.MOV",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A014 - Small boat across water.MOV",
+          "source_start_seconds": 0,
+          "source_end_seconds": 7,
+          "selection_status": "approximate_review_window",
+          "not_a_verified_final_cut": true
+        },
+        {
+          "asset_id": "S2E13-A009",
+          "filename": "S2E13-A009 - Marina docks and kayaks.HEIC",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A009 - Marina docks and kayaks.HEIC",
+          "source_start_seconds": null,
+          "source_end_seconds": null,
+          "selection_status": "still_image",
+          "not_a_verified_final_cut": true
+        }
+      ],
+      "decision_ids": [
+        "D06"
+      ],
+      "caption_instruction": "Create final captions from recorded voiceover and verified original speech; never blindly use machine text.",
+      "review_flags": []
+    },
+    {
+      "beat_id": "B09",
+      "title": "Home and family prank",
+      "proposed_timeline_start_seconds": 91.5,
+      "estimated_duration_seconds": 15.3,
+      "timing_status": "word_count_estimate_not_locked_to_recorded_voiceover",
+      "voiceover": "I took the fish home and gutted it. I also couldn’t resist showing my mom and sisters what I’d caught.",
+      "audio_mode": "new_voiceover_with_original_insert",
+      "original_audio_instruction": "A022 approximately 14.00–22.32s: family reaction. Use a short intelligible excerpt after direct review; no invented captions.",
+      "sources": [
+        {
+          "asset_id": "S2E13-A023",
+          "filename": "S2E13-A023 - Fish portrait at home take one.HEIC",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A023 - Fish portrait at home take one.HEIC",
+          "source_start_seconds": null,
+          "source_end_seconds": null,
+          "selection_status": "still_image",
+          "not_a_verified_final_cut": true
+        },
+        {
+          "asset_id": "S2E13-A022",
+          "filename": "S2E13-A022 - Pranking mom and sisters with the catfish.MOV",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A022 - Pranking mom and sisters with the catfish.MOV",
+          "source_start_seconds": 14,
+          "source_end_seconds": 22.32,
+          "selection_status": "approximate_review_window",
+          "not_a_verified_final_cut": true
+        }
+      ],
+      "decision_ids": [
+        "D07"
+      ],
+      "caption_instruction": "Create final captions from recorded voiceover and verified original speech; never blindly use machine text.",
+      "review_flags": [
+        "Original audio needs auditioning before captions/cuts."
+      ]
+    },
+    {
+      "beat_id": "B10",
+      "title": "Closing",
+      "proposed_timeline_start_seconds": 106.8,
+      "estimated_duration_seconds": 11.6,
+      "timing_status": "word_count_estimate_not_locked_to_recorded_voiceover",
+      "voiceover": "The nature is what would bring me back. The marina had great facilities, but next time I’d want more time to explore. Follow along for more boating spots.",
+      "audio_mode": "new_voiceover",
+      "original_audio_instruction": null,
+      "sources": [
+        {
+          "asset_id": "S2E13-A014",
+          "filename": "S2E13-A014 - Small boat across water.MOV",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A014 - Small boat across water.MOV",
+          "source_start_seconds": 0,
+          "source_end_seconds": 7,
+          "selection_status": "approximate_review_window",
+          "not_a_verified_final_cut": true
+        },
+        {
+          "asset_id": "S2E13-A009",
+          "filename": "S2E13-A009 - Marina docks and kayaks.HEIC",
+          "source_path": "footage/3NOAB 2.13 Stafford catfish/S2E13-A009 - Marina docks and kayaks.HEIC",
+          "source_start_seconds": null,
+          "source_end_seconds": null,
+          "selection_status": "still_image",
+          "not_a_verified_final_cut": true
+        }
+      ],
+      "decision_ids": [
+        "D08"
+      ],
+      "caption_instruction": "Create final captions from recorded voiceover and verified original speech; never blindly use machine text.",
+      "review_flags": []
+    }
+  ],
+  "excluded_asset_ids": [
+    "S2E13-A026",
+    "S2E13-A027",
+    "S2E13-A028",
+    "S2E13-A029"
+  ],
+  "unresolved_editor_checks": [
+    "Audition every original-audio selection.",
+    "Confirm visual match for rod holders and live well features.",
+    "Resolve exact cuts and vertical reframing after narration recording.",
+    "Use stills or adjusted narration where footage cannot cover a beat; do not fabricate missing footage."
+  ],
+  "creator_script_review": {
+    "status": "draft_1_wording_approved",
+    "feedback": "Sounds exactly like me",
+    "remaining_reviews": [
+      "Exact original-audio excerpts and cut boundaries",
+      "Final captions and recorded narration timing",
+      "Final assembled video"
+    ],
+    "audience_effect_validated": false
+  }
+}
